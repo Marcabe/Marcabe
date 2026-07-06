@@ -35,8 +35,8 @@ Ao longo do curso, também terei contacto com outras tecnologias e áreas, como:
 
 ## 📌 Projetos em destaque
 
-- Sistema de cadastro de clientes em Python
-- Exercícios de Python
+- [Sistema de Clientes em Python](https://github.com/Marcabe/sistema-clientes-python)
+- [Exercícios de Python](https://github.com/Marcabe/exercicios-python)
 - Projetos simples para praticar lógica, funções, listas, dicionários e ficheiros
 
 ## 🎯 Objetivo
