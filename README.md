@@ -53,4 +53,4 @@ Evoluir como programador, criar projetos reais e preparar-me para oportunidades 
 ## 📫 Contacto
 *   **LinkedIn:** [Marco Castro](https://www.linkedin.com/in/marco-castro-96567b419/)
 *   **E-mail:** markabe7@gmail.com
-    Podes acompanhar os meus projetos aqui no GitHub.
+
