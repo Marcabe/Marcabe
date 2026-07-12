@@ -51,5 +51,6 @@ Ao longo do curso, também terei contacto com outras tecnologias e áreas, como:
 Evoluir como programador, criar projetos reais e preparar-me para oportunidades na área de tecnologia, programação e suporte IT.
 
 ## 📫 Contacto
-
+*   **LinkedIn:** [Marco Castro](https://www.linkedin.com/in/marco-castro-96567b419/)
+*   **E-mail:** markabe7@gmail.com
 Podes acompanhar os meus projetos aqui no GitHub.
