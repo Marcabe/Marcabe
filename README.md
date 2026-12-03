@@ -1,56 +1,21 @@
-# Olá, eu sou o Marco 👋
+# Olá, eu sou o Marco Castro 👋
 
-Sou estudante de **Programação Informática na Tecnisign** e estou a construir o meu caminho na área de tecnologia.
+Sou estudante de **Programação Informática na Tecnisign** e estou a preparar a minha entrada na área de desenvolvimento de software. O meu foco é **C# e .NET**, com prática em Python, SQL, SQLite e Git.
 
-Atualmente estou focado em desenvolver as minhas bases em **Python**, lógica de programação, Git, GitHub, organização de projetos, bases de dados e fundamentos de suporte IT.
+## Projetos em destaque
 
-Este GitHub serve como portfólio dos meus estudos, exercícios e projetos práticos durante a minha evolução como programador.
+- **[Ficha de Medidas ANS](https://github.com/Marcabe/Ficha-de-Medidas-ANS)** — App Android criada para um gabinete de modelagem registar medidas de vestuário, juntar fotos e exportar o PDF e as imagens num ZIP. A versão Android usa Java e WebView para reutilizar a interface web.
+- **[Sistema de Clientes com SQLite](https://github.com/Marcabe/sistema-clientes-python-SQLlite)** — Aplicação em Python para praticar operações CRUD, organização em módulos e persistência com SQLite.
+- **[Sistema de Clientes em Python](https://github.com/Marcabe/sistema-clientes-python)** — Projeto para praticar funções, validação de dados e armazenamento em JSON.
+- **[Exercícios de Python](https://github.com/Marcabe/exercicios-python)** — Exercícios de lógica de programação e fundamentos da linguagem.
 
-## 🚀 Atualmente em aprendizagem
+## Formação e objetivo
 
-* Python
-* Lógica de programação
-* Git e GitHub
-* Manipulação de ficheiros
-* JSON
-* SQLite
-* Estruturas de dados básicas
-* Organização de projetos
-* Fundamentos de suporte IT
-* Redes e sistemas
+**Programação Informática · Tecnisign** — curso em andamento, com conclusão prevista em 2027.
 
-## 🎓 Formação
+Estou a aprofundar programação orientada a objetos e bases de dados. Procuro oportunidades de estágio ou de desenvolvimento júnior, com interesse especial em C# e .NET.
 
-**Programação Informática — Tecnisign**
-Curso em andamento, com previsão de conclusão em 2027.
+## Contacto
 
-Ao longo do curso, também terei contacto com outras tecnologias e áreas, como:
-
-* C/C++
-* Java
-* C#
-* SQL
-* Bases de dados
-* Desenvolvimento web
-* Segurança no desenvolvimento de software
-* Projetos de programação
-
-## 📌 Projetos em destaque
-
-* [Sistema de Clientes em Python](https://github.com/Marcabe/sistema-clientes-python)
-  Projeto CRUD desenvolvido em Python para praticar funções, listas, dicionários, validações e armazenamento de dados em JSON.
-
-* [Sistema de Clientes com SQLite](https://github.com/Marcabe/sistema-clientes-python-SQLlite)
-  Evolução do projeto anterior, utilizando banco de dados SQLite, organização em módulos e operações CRUD com base de dados.
-
-* [Exercícios de Python](https://github.com/Marcabe/exercicios-python)
-  Repositório com exercícios desenvolvidos durante os estudos de Python, lógica de programação e fundamentos da linguagem.
-
-## 🎯 Objetivo
-
-Evoluir como programador, criar projetos reais e preparar-me para oportunidades na área de tecnologia, programação e suporte IT.
-
-## 📫 Contacto
-*   **LinkedIn:** [Marco Castro](https://www.linkedin.com/in/marco-castro-96567b419/)
-*   **E-mail:** markabe7@gmail.com
-
+- [LinkedIn · Marco Castro](https://www.linkedin.com/in/marco-castro-96567b419/)
+- [E-mail](mailto:markabe7@gmail.com)
